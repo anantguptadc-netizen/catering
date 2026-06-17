@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Outdoor Catering ERP",
+  "description": "A complete ERP solution for Outdoor Catering, Events, Bulk Orders, and Function Management featuring kitchen production, inventory, costing, and CRM panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
